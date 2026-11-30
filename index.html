@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宋思远 · 作品集</title>
+<meta name="description" content="宋思远 · 沈阳理工大学 智能无人系统技术 · 作品集：个人简历、Tactical Front 战术前线项目、演示视频与文稿">
+<style>
+  :root{
+    --ink:#0b0c10; --panel:#12141b; --line:#242833; --text:#e9ecf3;
+    --muted:#98a0b3; --brass:#c9a96b; --accent:#7aa2ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:
+      radial-gradient(1200px 600px at 50% -10%, #1a2030 0%, var(--ink) 55%);
+      color:var(--text);font:16px/1.75 -apple-system,"Noto Sans SC","PingFang SC",sans-serif}
+  header{padding:72px 24px 40px;text-align:center}
+  .kicker{letter-spacing:.32em;font-size:12px;color:var(--brass);text-transform:uppercase}
+  h1{margin:14px 0 6px;font-size:clamp(2rem,7vw,3rem);letter-spacing:.02em;font-weight:700}
+  .sub{color:var(--muted);margin:0}
+  .sub b{color:var(--text);font-weight:500}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px 80px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:28px}
+  .card{background:linear-gradient(180deg,#141824,#101218);border:1px solid var(--line);
+        border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px;
+        transition:.25s;text-decoration:none;color:inherit}
+  .card:hover{border-color:#3a4560;transform:translateY(-3px)}
+  .tag{font-size:11px;letter-spacing:.18em;color:var(--brass);text-transform:uppercase}
+  .card h2{margin:0;font-size:1.18rem;font-weight:650}
+  .card p{margin:0;color:var(--muted);font-size:14.5px}
+  .go{margin-top:auto;color:var(--accent);font-size:14px}
+  .wide{grid-column:1/-1}
+  video{width:100%;border-radius:14px;border:1px solid var(--line);background:#000;display:block}
+  ul.feat{margin:6px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px}
+  ul.feat li{margin:3px 0}
+  .meta{display:flex;gap:14px;flex-wrap:wrap;color:#6c7488;font-size:13px;margin-top:16px}
+  footer{text-align:center;color:#525a6b;font-size:13px;padding:0 0 60px}
+  footer a{color:#7aa2ff;text-decoration:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Portfolio · 2026</div>
+  <h1>宋思远</h1>
+  <p class="sub">沈阳理工大学 · <b>智能无人系统技术</b> · 本科在读</p>
+</header>
+
+<div class="wrap">
+  <div class="grid">
+
+    <a class="card" href="resume.html">
+      <span class="tag">Resume</span>
+      <h2>个人简历 · 编辑风</h2>
+      <p>排版作品：墨黑 / 铜金 / 暖纸配色，单页 HTML 自包含实现，桌面与手机自适应。</p>
+      <span class="go">查看简历 →</span>
+    </a>
+
+    <a class="card" href="files/宋思远-演示文稿.pptx" download>
+      <span class="tag">Slides</span>
+      <h2>项目演示文稿</h2>
+      <p>《Tactical Front · 战术前线》改造说明演示文稿（PPTX）。</p>
+      <span class="go">下载 PPTX →</span>
+    </a>
+
+    <a class="card" href="files/宋思远-项目文件.zip" download>
+      <span class="tag">Code · Python</span>
+      <h2>Tactical Front · 战术前线</h2>
+      <p>Python + pygame-ce 的战棋游戏项目源码，含程序合成的三段 BGM、剧情系统与 12 张情节插图。</p>
+      <ul class="feat">
+        <li>场景自动切换背景音乐（筝 / 箫 / 战鼓 / 二胡），首次启动合成缓存</li>
+        <li><code>story_ext.py</code> 剧情线：军议、军中密令、战中对白、战后尾声</li>
+        <li>一键满级与关卡解锁，五关战役 + 结局演出</li>
+      </ul>
+      <span class="go">下载源码 ZIP（15 MB）→</span>
+    </a>
+
+    <div class="card wide">
+      <span class="tag">Demo · Video</span>
+      <h2>项目演示视频</h2>
+      <p>实机录屏，720p 网页压缩版（原片 2560×1528 / 16.5 Mbps）。</p>
+      <video controls preload="metadata" playsinline poster="">
+        <source src="media/demo.mp4" type="video/mp4">
+        你的浏览器不支持内嵌播放，<a href="media/demo.mp4">点此下载视频</a>。
+      </video>
+    </div>
+
+  </div>
+
+  <div class="meta">
+    <span>四件作品：简历 / 演示文稿 / 源码 / 视频</span>
+    <span>更新于 2026-11</span>
+    <span><a href="https://github.com/song1754">github.com/song1754</a></span>
+  </div>
+</div>
+
+<footer>© 2026 song1754 · 宋思远</footer>
+</body>
+</html>
